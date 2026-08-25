@@ -1,4 +1,4 @@
-# 🛡️ HAR Security Auditor
+# 🛡️ HAR Security Analyzer
 
 Turn a browser **HAR** (HTTP Archive) export into a **security & privacy review** — right in your browser. Drop in a `.har` file and get a graded report of leaked secrets, missing security headers, insecure cookies, third-party trackers, PII sent off-site, and mixed content.
 
